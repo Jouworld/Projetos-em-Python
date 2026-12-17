@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+openai
+
+
+# requests: faz requisições HTTP, como acessar páginas e consumir APIs.
+# beautifulsoup4: lê HTML e XML e extrai dados deles, como links, textos e tabelas.
+# openai: biblioteca oficial para usar a API da OpenAI no Python, permitindo integrar modelos de IA para gerar texto, analisar dados, criar imagens e mais (requer uma chave de API).
